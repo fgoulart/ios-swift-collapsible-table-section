@@ -3,6 +3,7 @@
 //  ios-swift-collapsible-table-section
 //
 //  English (en) user-facing copy for the customer feature.
+//  IOS-1: lista de clientes com email único e nome.
 //
 
 import Foundation
