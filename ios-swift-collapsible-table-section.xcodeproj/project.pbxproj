@@ -21,6 +21,7 @@
 		A1B2C3D41E10000400000004 /* AddCustomerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D41E10004400000044 /* AddCustomerViewController.swift */; };
 		A1B2C3D41E10000500000005 /* CustomerTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D41E10005500000055 /* CustomerTableViewCell.swift */; };
 		A1B2C3D41E10000600000006 /* CustomerStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D41E10006600000066 /* CustomerStoreTests.swift */; };
+		A1B2C3D41E10011200000112 /* CustomerStrings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D41E10012200000122 /* CustomerStrings.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -50,6 +51,7 @@
 		A1B2C3D41E10004400000044 /* AddCustomerViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AddCustomerViewController.swift; sourceTree = "<group>"; };
 		A1B2C3D41E10005500000055 /* CustomerTableViewCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CustomerTableViewCell.swift; sourceTree = "<group>"; };
 		A1B2C3D41E10006600000066 /* CustomerStoreTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CustomerStoreTests.swift; sourceTree = "<group>"; };
+		A1B2C3D41E10012200000122 /* CustomerStrings.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CustomerStrings.swift; sourceTree = "<group>"; };
 		A1B2C3D41E10008800000088 /* ios-swift-collapsible-table-sectionTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "ios-swift-collapsible-table-sectionTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -98,6 +100,7 @@
 				A1B2C3D41E10003300000033 /* CustomerListViewController.swift */,
 				A1B2C3D41E10004400000044 /* AddCustomerViewController.swift */,
 				A1B2C3D41E10005500000055 /* CustomerTableViewCell.swift */,
+				A1B2C3D41E10012200000122 /* CustomerStrings.swift */,
 				0A908DF51CFCAA9200470F33 /* Assets.xcassets */,
 				0A908DF71CFCAA9200470F33 /* LaunchScreen.storyboard */,
 				0A908DFA1CFCAA9200470F33 /* Info.plist */,
@@ -230,6 +233,7 @@
 				A1B2C3D41E10000300000003 /* CustomerListViewController.swift in Sources */,
 				A1B2C3D41E10000400000004 /* AddCustomerViewController.swift in Sources */,
 				A1B2C3D41E10000500000005 /* CustomerTableViewCell.swift in Sources */,
+				A1B2C3D41E10011200000112 /* CustomerStrings.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -316,7 +320,7 @@
 				SDKROOT = iphoneos;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
-				SWIFT_VERSION = 4.2;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -367,7 +371,7 @@
 				SDKROOT = iphoneos;
 				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
 				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
-				SWIFT_VERSION = 4.2;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VALIDATE_PRODUCT = YES;
 			};
@@ -381,6 +385,7 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = "su.ios-swift-collapsible-table-section";
+				PRODUCT_MODULE_NAME = "ios_swift_collapsible_table_section";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 			};
@@ -394,6 +399,7 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = "su.ios-swift-collapsible-table-section";
+				PRODUCT_MODULE_NAME = "ios_swift_collapsible_table_section";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 			};
