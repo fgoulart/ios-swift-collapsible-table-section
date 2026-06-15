@@ -8,6 +8,9 @@
 
 /* Begin PBXBuildFile section */
 		0A12C8C21D9C3AAF00D0BEE3 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A12C8C11D9C3AAF00D0BEE3 /* Extensions.swift */; };
+		0AB100011D9C3AAF00D0BEE3 /* Customer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AB100001D9C3AAF00D0BEE3 /* Customer.swift */; };
+		0AB100031D9C3AAF00D0BEE3 /* CustomerListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AB100021D9C3AAF00D0BEE3 /* CustomerListViewController.swift */; };
+		0AB100051D9C3AAF00D0BEE3 /* AddCustomerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AB100041D9C3AAF00D0BEE3 /* AddCustomerViewController.swift */; };
 		0A6AFF931F31311800FA070E /* ExampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A6AFF921F31311800FA070E /* ExampleData.swift */; };
 		0A8465851F1DBC6E002CD874 /* CollapsibleTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A8465841F1DBC6E002CD874 /* CollapsibleTableViewCell.swift */; };
 		0A908DEF1CFCAA9200470F33 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A908DEE1CFCAA9200470F33 /* AppDelegate.swift */; };
@@ -28,6 +31,9 @@
 		0A908DFA1CFCAA9200470F33 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		0A908E001CFCAC7500470F33 /* CollapsibleTableViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CollapsibleTableViewController.swift; sourceTree = "<group>"; };
 		0A908E021CFCB8D600470F33 /* CollapsibleTableViewHeader.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CollapsibleTableViewHeader.swift; sourceTree = "<group>"; };
+		0AB100001D9C3AAF00D0BEE3 /* Customer.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Customer.swift; sourceTree = "<group>"; };
+		0AB100021D9C3AAF00D0BEE3 /* CustomerListViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CustomerListViewController.swift; sourceTree = "<group>"; };
+		0AB100041D9C3AAF00D0BEE3 /* AddCustomerViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AddCustomerViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -69,6 +75,9 @@
 				0A12C8C11D9C3AAF00D0BEE3 /* Extensions.swift */,
 				0A8465841F1DBC6E002CD874 /* CollapsibleTableViewCell.swift */,
 				0A6AFF921F31311800FA070E /* ExampleData.swift */,
+				0AB100001D9C3AAF00D0BEE3 /* Customer.swift */,
+				0AB100021D9C3AAF00D0BEE3 /* CustomerListViewController.swift */,
+				0AB100041D9C3AAF00D0BEE3 /* AddCustomerViewController.swift */,
 			);
 			path = "ios-swift-collapsible-table-section";
 			sourceTree = "<group>";
@@ -150,6 +159,9 @@
 				0A8465851F1DBC6E002CD874 /* CollapsibleTableViewCell.swift in Sources */,
 				0A908DEF1CFCAA9200470F33 /* AppDelegate.swift in Sources */,
 				0A12C8C21D9C3AAF00D0BEE3 /* Extensions.swift in Sources */,
+				0AB100011D9C3AAF00D0BEE3 /* Customer.swift in Sources */,
+				0AB100031D9C3AAF00D0BEE3 /* CustomerListViewController.swift in Sources */,
+				0AB100051D9C3AAF00D0BEE3 /* AddCustomerViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

@@ -18,7 +18,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         // Override point for customization after application launch.
         self.window = UIWindow(frame:UIScreen.main.bounds)
         self.window?.makeKeyAndVisible()
-        self.window?.rootViewController = UINavigationController(rootViewController: CollapsibleTableViewController())
+        self.window?.rootViewController = UINavigationController(rootViewController: CustomerListViewController())
         return true
     }
 
